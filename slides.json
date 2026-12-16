@@ -72,7 +72,7 @@
     {
       "id": "measuring",
       "heading": "Measuring What *Matters*",
-      "body": "Care that goes unrecorded is easily undone.\n\nThe Ecological Registry records each garden against the same pillars — biodiversity, soil and water, habitat, connectivity, and evidence — and follows it over time.\n\nWhen we change what we value, we change what we measure.\nWhat we measure, we improve."
+      "body": "Care that goes unrecorded is easily undone.\n\nThe Ecological Registry records each garden across five pillars — structure, soil, water, habitat, and connectivity — supported by evidence, and follows it over time.\n\nWhen we change what we value, we change what we measure.\nWhat we measure, we improve."
     },
     {
       "id": "culture-as-practice",
@@ -143,6 +143,21 @@
       "id": "on-time",
       "heading": "On *Time*",
       "body": "Much of what we build will not resolve quickly.\n\nSome outcomes will only be visible years from now.\nTime is not an obstacle to manage, but a collaborator to work with.\n\nSuccess here is measured by longevity."
+    },
+    {
+      "id": "on-truth",
+      "heading": "On *Truth*",
+      "body": "Truth is more useful than agreement.\n\nWe welcome the question that unsettles us and the evidence that changes our minds.\n\nBeing wrong is not failure.\nRefusing to learn is."
+    },
+    {
+      "id": "on-intelligence",
+      "heading": "On *Intelligence*",
+      "body": "We work with new forms of intelligence to deepen our understanding of the living world.\n\nTechnology should extend our curiosity, not replace our judgement.\n\nIntelligence is most valuable when it brings us closer to what is real.\n\nThe ground remains our teacher."
+    },
+    {
+      "id": "on-progress",
+      "heading": "On *Progress*",
+      "body": "Movement is not always progress.\n\nA small studio can contribute to something much larger than itself.\n\nWe move forward with ambition, but not at the expense of care.\n\nWhat we become matters as much as what we build."
     },
     {
       "id": "ongoing",
